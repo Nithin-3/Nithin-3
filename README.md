@@ -16,36 +16,6 @@
 
 ---
 
-## <span style="color:#1793d1">user@nithin:~$</span> ./github-stats --real
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Nithin-3&show_icons=true&theme=transparent&hide_border=true&icon_color=1793d1&title_color=1793d1&text_color=f0f6fc&bg_color=0d1117&cache_seconds=0" />
-        <img width="100%" src="https://github-readme-stats.vercel.app/api?username=Nithin-3&show_icons=true&theme=transparent&hide_border=true&icon_color=1793d1&title_color=1793d1&text_color=f0f6fc&bg_color=0d1117&cache_seconds=0" alt="GitHub Stats" />
-      </picture>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com?user=Nithin-3&theme=transparent&hide_border=true&ring=1793d1&fire=1793d1&currStreakLabel=1793d1&sideLabels=f0f6fc&background=0d1117" />
-        <img width="100%" src="https://github-readme-streak-stats.herokuapp.com?user=Nithin-3&theme=transparent&hide_border=true&ring=1793d1&fire=1793d1&currStreakLabel=1793d1&sideLabels=f0f6fc&background=0d1117" alt="GitHub Streak Stats" />
-      </picture>
-    </td>
-  </tr>
-</table>
-
----
-
-## <span style="color:#1793d1">user@nithin:~$</span> ./metrics --dashboard
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nithin-3/Nithin-3/main/assets/metrics.svg" />
-    <img width="98%" src="https://raw.githubusercontent.com/Nithin-3/Nithin-3/main/assets/metrics.svg" alt="Metrics Dashboard" />
-  </picture>
-</p>
-
----
-
 ## <span style="color:#1793d1">user@nithin:~$</span> tree -L 1 projects/game-dev/
 
 ```text
@@ -135,3 +105,32 @@
 </p>
 
 ---
+
+## <span style="color:#1793d1">user@nithin:~$</span> ./github-stats --real
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Nithin-3&show_icons=true&theme=transparent&hide_border=true&icon_color=1793d1&title_color=1793d1&text_color=f0f6fc&bg_color=0d1117&cache_seconds=0" />
+        <img width="100%" src="https://github-readme-stats.vercel.app/api?username=Nithin-3&show_icons=true&theme=transparent&hide_border=true&icon_color=1793d1&title_color=1793d1&text_color=f0f6fc&bg_color=0d1117&cache_seconds=0" alt="GitHub Stats" />
+      </picture>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com?user=Nithin-3&theme=transparent&hide_border=true&ring=1793d1&fire=1793d1&currStreakLabel=1793d1&sideLabels=f0f6fc&background=0d1117" />
+        <img width="100%" src="https://github-readme-streak-stats.herokuapp.com?user=Nithin-3&theme=transparent&hide_border=true&ring=1793d1&fire=1793d1&currStreakLabel=1793d1&sideLabels=f0f6fc&background=0d1117" alt="GitHub Streak Stats" />
+      </picture>
+    </td>
+  </tr>
+</table>
+
+---
+
+## <span style="color:#1793d1">user@nithin:~$</span> ./metrics --dashboard
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nithin-3/Nithin-3/main/assets/metrics.svg" />
+    <img width="98%" src="https://raw.githubusercontent.com/Nithin-3/Nithin-3/main/assets/metrics.svg" alt="Metrics Dashboard" />
+  </picture>
+</p>
+
