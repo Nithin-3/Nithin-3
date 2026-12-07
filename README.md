@@ -54,7 +54,8 @@
   ├── stickman-fantasum/              Unity — 2D endless runner, 5 power-ups
   ├── shutter-minds/                  Unity — 3D horror game
   ├── physics-engine/                 C++   — Collisions, forces, gravity
-  └── rollback-netcode(unnamed)/      C     — SDL3, rollback netcode (WIP)
+  ├── rollback-netcode(unnamed)/      C     — SDL3, rollback netcode (WIP)
+  └── project-fow/                    TS    — 2D top-down fog-of-war prototype
 ```
 
 <br>
@@ -94,6 +95,18 @@
       <img src="https://img.shields.io/badge/Node.js-2ea043?style=flat" alt="Node.js">
       <img src="https://img.shields.io/badge/PC-d29922?style=flat" alt="PC"><br>
       Low-level rollback netcode fully in C. Render control HUD under development.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>Project-FOW</b><br>
+      <img src="https://img.shields.io/badge/TypeScript-2ea043?style=flat" alt="TypeScript">
+      <img src="https://img.shields.io/badge/HTML%20Canvas-1793d1?style=flat" alt="HTML Canvas">
+      <img src="https://img.shields.io/badge/Vite-bc8cff?style=flat" alt="Vite">
+      <img src="https://img.shields.io/badge/Web-d29922?style=flat" alt="Web"><br>
+      2D top-down prototype focused on fog of war. Procedural world generation, navmesh with bidirectional A* pathfinding, and custom shadow/visibility casting on HTML Canvas.
+    </td>
+    <td width="50%" valign="top">
     </td>
   </tr>
 </table>
